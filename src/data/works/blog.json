@@ -1,0 +1,13 @@
+{
+  "slug": "blog",
+  "title": "Personal Blog Platform",
+  "description": "A clean, content-focused blogging platform with markdown support and beautiful typography.",
+  "content": "A minimalist blog platform built for writers who want their words to shine. The design philosophy centers on typography and readability, ensuring that the content always takes center stage.\n\nFeatures:\n- Markdown content support\n- Syntax highlighting for code blocks\n- Reading time estimates\n- Category and tag organization\n- RSS feed generation",
+  "coverImage": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=800&q=80",
+  "tags": ["Next.js", "Markdown", "CSS"],
+  "date": "2026-02-15",
+  "links": {
+    "live": "https://example.com/blog",
+    "github": "https://github.com/example/blog"
+  }
+}

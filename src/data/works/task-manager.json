@@ -1,0 +1,12 @@
+{
+  "slug": "task-manager",
+  "title": "Task Management System",
+  "description": "A comprehensive task management application with project organization, due dates, and collaboration features.",
+  "content": "A full-featured task management system designed for teams and individuals. The application emphasizes clean design and intuitive interactions, making productivity feel effortless rather than burdensome.\n\nFeatures:\n- Kanban board and list view\n- Drag and drop task organization\n- Due dates and reminders\n- Category and tag system\n- Progress tracking dashboard",
+  "coverImage": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=800&q=80",
+  "tags": ["Next.js", "TypeScript", "Tailwind"],
+  "date": "2026-03-10",
+  "links": {
+    "github": "https://github.com/example/task-manager"
+  }
+}

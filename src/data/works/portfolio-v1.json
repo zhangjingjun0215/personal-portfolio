@@ -1,0 +1,12 @@
+{
+  "slug": "portfolio-v1",
+  "title": "Portfolio Website v1",
+  "description": "The first iteration of my personal portfolio, built with vanilla HTML, CSS, and JavaScript.",
+  "content": "My initial portfolio website marked the beginning of my journey in web development. This version taught me the fundamentals of HTML structure, CSS styling, and JavaScript interactions.\n\nThis project represents my starting point and reminds me of the progress I've made since then.\n\nTechnologies used:\n- Semantic HTML5\n- CSS Grid and Flexbox\n- Vanilla JavaScript\n- CSS animations",
+  "coverImage": "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=800&q=80",
+  "tags": ["HTML", "CSS", "JavaScript"],
+  "date": "2026-01-20",
+  "links": {
+    "github": "https://github.com/example/portfolio-v1"
+  }
+}

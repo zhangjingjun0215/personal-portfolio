@@ -1,0 +1,13 @@
+{
+  "slug": "ecommerce",
+  "title": "Minimalist E-commerce Store",
+  "description": "A thoughtfully designed e-commerce platform focusing on product presentation and seamless checkout experience.",
+  "content": "This e-commerce project explores the intersection of beautiful design and functional commerce. Every element has been carefully considered to create a shopping experience that feels premium yet accessible.\n\nHighlights:\n- Product galleries with zoom functionality\n- Shopping cart with real-time updates\n- Secure checkout flow\n- Order tracking system\n- Mobile-first responsive design",
+  "coverImage": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80",
+  "tags": ["React", "Node.js", "MongoDB"],
+  "date": "2026-02-28",
+  "links": {
+    "live": "https://example.com/shop",
+    "github": "https://github.com/example/ecommerce"
+  }
+}

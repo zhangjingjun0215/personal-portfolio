@@ -1,0 +1,13 @@
+{
+  "slug": "weather-app",
+  "title": "Weather Dashboard",
+  "description": "A sleek weather application that provides real-time weather data with beautiful visualizations and location-based forecasts.",
+  "content": "This weather dashboard showcases modern web development skills with real-time API integration, interactive maps, and responsive design. Built with React and styled with a clean, minimalist aesthetic that prioritizes readability and user experience.\n\nKey features include:\n- Real-time weather data from OpenWeatherMap API\n- 7-day forecast with hourly breakdowns\n- Interactive map with weather overlays\n- Location search with autocomplete\n- Dark and light mode support",
+  "coverImage": "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=800&q=80",
+  "tags": ["React", "API Integration", "CSS"],
+  "date": "2026-03-15",
+  "links": {
+    "live": "https://example.com/weather",
+    "github": "https://github.com/example/weather-app"
+  }
+}
