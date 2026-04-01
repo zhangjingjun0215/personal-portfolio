@@ -1,0 +1,13 @@
+{
+  "slug": "field-notes-guestbook",
+  "title": "Field Notes Guestbook",
+  "description": "A full-stack guestbook built with Next.js and Supabase, featuring nickname-based posting, pixel avatars, and an admin moderation desk.",
+  "content": "Field Notes Guestbook is a lightweight full-stack web project that turns a simple message board into a polished public-facing product.\n\nThe public board requires a nickname for every note, generates a deterministic pixel avatar for each anonymous source, and keeps the interaction model intentionally simple: write, publish, and browse.\n\nBehind the scenes, the app uses Next.js route handlers, Supabase tables and policies, server-side rate limiting, and an admin-only moderation session backed by secure cookies and a server-side secret key.\n\nThe second iteration focused on product feel as much as backend correctness: a stronger editorial guestbook interface, better card composition, search, bulk delete, and moderation logs.\n\nHighlights:\n- Next.js 16 App Router\n- Supabase database and server-only admin access\n- Deterministic SVG pixel avatars\n- Public posting with server-side anti-spam limits\n- Admin search, bulk delete, and operation logging",
+  "coverImage": "/works/field-notes-guestbook-cover.svg",
+  "tags": ["Next.js", "Supabase", "Full Stack", "Course Project"],
+  "date": "2026-04-01",
+  "links": {
+    "live": "https://vibe-course-guestbook.vercel.app",
+    "github": "https://github.com/zhangjingjun0215/vibe_course"
+  }
+}
